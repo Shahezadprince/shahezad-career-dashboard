@@ -1,8 +1,57 @@
 {
-  "generated_at": "2026-11-30T10:48:48.682Z",
-  "jobs_count": 0,
+  "generated_at": "2026-11-30T12:30:00Z",
+  "jobs_count": 3,
   "observations_count": 0,
-  "jobs": [],
+  "jobs": [
+    {
+      "title": "SERVICE DESK ANALYST L1",
+      "company": "Wipro Limited",
+      "location": "Pune, Maharashtra, India",
+      "url": "https://careers.wipro.com/job/SERVICE-DESK-ANALYST-L1/222676-en_US/",
+      "source_job_url": "https://careers.wipro.com/job/SERVICE-DESK-ANALYST-L1/222676-en_US/",
+      "source": "Employer careers",
+      "published_utc": "2026-11-30T00:00:00Z",
+      "posting_date_evidence": "Employer career page: Posting Start Date 30 Nov 2026",
+      "salary_evidence": "Not disclosed",
+      "employment_type": "Full-time (verify)",
+      "job_level": "L1",
+      "work_mode": "On-site; Pune office; rotational shifts",
+      "employer_verification_status": "Employer career page located; verify vacancy remains open before applying",
+      "discovery_status": "Review lead"
+    },
+    {
+      "title": "Global Service Desk Engineer",
+      "company": "Anthesis Group",
+      "location": "Pune, Maharashtra, India",
+      "url": "https://anthesisgroup.pinpointhq.com/postings/05a2a7cc-af13-4472-91c0-d10db9525866",
+      "source_job_url": "https://anthesisgroup.pinpointhq.com/postings/05a2a7cc-af13-4472-91c0-d10db9525866",
+      "source": "Employer careers",
+      "source_updated_utc": "2026-11-30T12:30:00Z",
+      "posting_date_evidence": "Original employer posting date not shown; listing reconfirmed live 30 Nov 2026 by Simplify; verify on employer page",
+      "salary_evidence": "Not disclosed",
+      "employment_type": "Permanent - Full Time",
+      "job_level": "L1",
+      "work_mode": "Hybrid",
+      "employer_verification_status": "Official employer application page located; current status should be checked on page",
+      "discovery_status": "Review lead"
+    },
+    {
+      "title": "SERVICE DESK (L1 / L2)",
+      "company": "Zensar Technologies",
+      "location": "Pune, Maharashtra, India",
+      "url": "https://fa-etvl-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/151985/",
+      "source_job_url": "https://fa-etvl-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/151985/",
+      "source": "Employer careers",
+      "published_utc": "2026-11-26T09:08:00Z",
+      "posting_date_evidence": "Employer career page: Posting Date 26 Nov 2026; apply before 30 Dec 2026",
+      "salary_evidence": "Not disclosed",
+      "employment_type": "Not specified",
+      "job_level": "L1 / L2",
+      "work_mode": "Work from anywhere (listed by employer)",
+      "employer_verification_status": "Employer career page located; application deadline shown as 30 Dec 2026",
+      "discovery_status": "Review lead"
+    }
+  ],
   "observations": [],
-  "privacy": "Public job listing fields only. No candidate profile, contact details, résumé, application ledger, or personal statuses."
+  "privacy": "Public job listing fields only. No candidate profile, contact details, résumé, application ledger, or personal statuses. Review leads require vacancy-status and fit verification before applying."
 }
