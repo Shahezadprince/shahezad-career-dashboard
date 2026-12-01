@@ -13,6 +13,9 @@ Candidate name/contact details, résumé, credentials, application ledger, appli
 
 ## Deployment
 
-GitHub Pages is deployed from `main` by `.github/workflows/pages.yml`. The private source workflow copies only the sanitized `dashboard/data/jobs.json` file to this repository. Its publishing credential must be a fine-grained token scoped only to this public repository with Contents read/write permission.
+GitHub Pages is deployed from `main` by `.github/workflows/pages.yml`. The private, manually triggered job-discovery workflow copies only the sanitized `dashboard/data/jobs.json` file to this repository after a successful run. Its publishing credential must be a fine-grained token scoped only to this public repository with Contents read/write permission.
 
 No server, paid API, or VPS is required.
+## Refresh behavior
+
+The dashboard does not run searches or refresh on a timer. Start the manual job-discovery workflow in the private repository, wait for publishing to complete, then select **Reload page** on the dashboard.
