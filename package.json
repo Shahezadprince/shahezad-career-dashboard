@@ -1,0 +1,18 @@
+{
+  "name": "shahezad-career-dashboard",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Mobile-first career command center for IT job discovery, filtering, application tracking and application drafting, served statically from GitHub Pages.",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.js",
+    "build:feed": "node scripts/build-feed.mjs",
+    "serve": "node scripts/serve.mjs"
+  },
+  "devDependencies": {
+    "jsdom": "^31.0.1"
+  }
+}

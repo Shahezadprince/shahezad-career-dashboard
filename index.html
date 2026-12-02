@@ -1,55 +1,78 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="light">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#101827"><title>Career OS — Job Dashboard</title>
-<style>
-:root{color-scheme:dark;--bg:#0b1220;--panel:#111c2e;--panel2:#16243a;--line:#26364d;--muted:#91a2b9;--text:#edf3fb;--accent:#8db7ff;--green:#6ed6ae;--amber:#f3c875}
-*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 15% -10%,#1b3150 0,transparent 42%),var(--bg);color:var(--text);font:14px/1.5 Inter,system-ui,-apple-system,Segoe UI,sans-serif}.shell{max-width:1350px;margin:auto;padding:24px}.top{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-bottom:22px}.brand{display:flex;align-items:center;gap:12px}.mark{width:42px;height:42px;border-radius:13px;background:linear-gradient(145deg,#8db7ff,#6ed6ae);display:grid;place-items:center;color:#07111f;font-weight:900;font-size:18px}.eyebrow,.hint,.small{color:var(--muted);font-size:11px}.eyebrow{text-transform:uppercase;letter-spacing:.14em}.brand h1{font-size:20px;margin:1px 0}.actions,.filters{display:flex;gap:8px;flex-wrap:wrap}.btn,.field{border:1px solid var(--line);background:var(--panel);color:var(--text);border-radius:10px;padding:9px 12px}.btn{cursor:pointer}.btn.primary{background:var(--accent);color:#081321;font-weight:700;border-color:var(--accent)}.notice{border:1px solid #30465f;background:#12233a;padding:12px 15px;border-radius:12px;color:#c5d5e9;margin-bottom:16px}.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}.metric,.panel{background:linear-gradient(180deg,rgba(22,36,58,.96),rgba(17,28,46,.96));border:1px solid var(--line);border-radius:15px}.metric{padding:15px}.metric .value{font-size:27px;font-weight:750;margin-top:4px}.layout{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(260px,.7fr);gap:14px;margin-top:14px}.panel{padding:17px}.panel-head{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:13px}.panel h2{font-size:15px;margin:0}.muted{color:var(--muted)}.search{flex:1;min-width:160px}.jobs{display:flex;flex-direction:column;gap:9px;margin-top:12px}.job{padding:13px;border:1px solid var(--line);border-radius:12px;background:rgba(8,17,30,.55)}.jobtop{display:flex;justify-content:space-between;gap:10px}.job h3{margin:0;font-size:14px}.company{color:#c4d2e4;font-size:12px;margin-top:3px}.meta{display:flex;flex-wrap:wrap;gap:7px;margin-top:9px;color:var(--muted);font-size:11px}.tag{border:1px solid var(--line);padding:3px 7px;border-radius:99px}.jobfoot{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:11px}.job a{color:var(--accent);text-decoration:none}.score{font-size:12px;color:var(--green);font-weight:700}.empty{padding:28px 15px;text-align:center;color:var(--muted);border:1px dashed var(--line);border-radius:12px}.side{display:flex;flex-direction:column;gap:14px}.stage{display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px solid var(--line)}.pager{display:flex;align-items:center;justify-content:center;gap:12px;padding:12px 0;flex-wrap:wrap}.pager button:disabled{opacity:.45;cursor:not-allowed}.foot{margin:18px 2px;color:var(--muted);font-size:11px}@media(max-width:850px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.layout{grid-template-columns:1fr}}@media(max-width:560px){.shell{padding:14px}.top{align-items:flex-start;flex-direction:column}.actions{width:100%}.actions .btn{flex:1}.panel{padding:13px}.jobtop,.jobfoot{align-items:flex-start;flex-direction:column}}
- .chooser{min-height:100vh;display:flex;align-items:center;justify-content:center;gap:22px;padding:24px;background:radial-gradient(ellipse at 15% -10%,#1b3150 0,transparent 42%),var(--bg)}.track-choice{width:min(320px,30vw);min-height:180px;border:1px solid #3a5272;border-radius:22px;background:linear-gradient(145deg,#1b3150,#111c2e);color:var(--text);font-size:clamp(20px,3vw,30px);font-weight:800;cursor:pointer;box-shadow:0 18px 45px #0005}.track-choice:hover{border-color:var(--accent);transform:translateY(-2px)}#dashboard .top,#dashboard>.shell>.notice,#dashboard .grid,#dashboard aside,#dashboard .foot,#dashboard #observationSection{display:none!important}#dashboard .layout{display:block;margin:0}#dashboard main.panel{min-height:100vh;border:0;border-radius:0;padding:24px;background:transparent}#dashboard .filters{margin-bottom:12px}#dashboard #location,#dashboard #kind,#dashboard #dateRange,#dashboard #dateFrom,#dashboard #dateTo,#dashboard #applyFilters,#dashboard .filters+.small{display:none!important}#dashboard .filters{display:flex}#dashboard #search{max-width:520px}#dashboard .panel-head{margin-bottom:18px}#dashboard .job{background:var(--panel)}#dashboard .back-row{margin-bottom:14px}#dashboard .back-row button{border:1px solid var(--line);background:var(--panel);color:var(--text);border-radius:9px;padding:8px 12px;cursor:pointer}@media(max-width:650px){.chooser{flex-direction:column}.track-choice{width:min(420px,90vw);min-height:130px}#dashboard main.panel{padding:14px}}
-</style></head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#12233a">
+<meta name="description" content="Career Command Center for IT support job discovery, filtering, application tracking and application drafting.">
+<meta name="robots" content="noindex, nofollow">
+<title>Career Command Center · Job Dashboard</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%231b66c9'/><text x='16' y='23' font-family='system-ui' font-size='18' font-weight='700' text-anchor='middle' fill='white'>C</text></svg>">
+<link rel="stylesheet" href="assets/css/app.css">
+</head>
 <body>
-<div id="dashboard"><div class="shell">
-<header class="top"><div class="brand"><div class="mark">C</div><div><div class="eyebrow">Personal career operations</div><h1>Career OS · Job Dashboard</h1></div></div><div class="actions"><button class="btn primary" id="refresh">Reload page</button><a class="btn" href="https://github.com/Shahezadprince/shahezad-job-automation/actions">Automation runs</a></div></header>
-<div class="notice"><b>Public vacancy feed only.</b> This site displays job listing information. Candidate profile, contact information, résumé, application records and personal statuses are not published here. The feed updates after you manually run job discovery and the publishing step completes. Select Reload page to fetch the latest published feed.</div>
-<section class="grid">
-<div class="metric"><div class="hint">Jobs in feed</div><div class="value" id="count">—</div></div>
-<div class="metric"><div class="hint">Additional observations</div><div class="value" id="observations">—</div></div>
-<div class="metric"><div class="hint">Last feed generated</div><div class="value" style="font-size:15px" id="generated">Waiting</div></div>
-<div class="metric"><div class="hint">Feed status</div><div class="value" style="font-size:18px" id="state">Loading</div></div>
-</section>
-<div class="layout"><main class="panel"><div class="panel-head"><h2>Job inbox</h2><span class="small" id="shown"></span></div>
-<div class="filters"><input class="field search" id="search" placeholder="Search role, employer, location…"><select class="field" id="remoteOnly"><option value="all">All India openings</option><option value="remote">Remote only</option></select><select class="field" id="location"><option value="">All locations</option></select><select class="field" id="kind"><option value="">All employment types</option></select><select class="field" id="dateRange" aria-label="Filter by source date"><option value="all" selected>All dates</option><option value="1">Last 24 hours</option><option value="7">Last 7 days</option><option value="30">Last 30 days</option><option value="90">Last 90 days</option><option value="custom">Custom range</option><option value="undated">Undated only</option></select><input class="field" id="dateFrom" type="date" aria-label="Start date" hidden><input class="field" id="dateTo" type="date" aria-label="End date" hidden><button class="btn primary" id="applyFilters">Apply filters</button></div><div class="small" style="margin-top:7px">Date filter uses available source timestamps. Aggregator update dates are not proof of the employer’s original posting date.</div>
-<div class="jobs" id="jobs"><div class="empty">Loading job feed…</div></div>
-<section id="observationSection" class="panel" style="margin-top:16px"><div class="panel-head"><h2>Other search results · manual review</h2><span class="small" id="observationShown">0 retained</span></div><p class="small">These links were discovered by search but do not contain enough evidence to be shown as confirmed vacancies. They are kept here for review, not mixed into the job inbox.</p><div class="jobs" id="observationList"><div class="empty">No additional observations.</div></div><div class="pager" id="observationPager" aria-live="polite"></div></section></main>
-<aside class="side"><section class="panel"><div class="panel-head"><h2>Feed summary</h2></div><div class="small" id="summary">Waiting for the first successful publishing run.</div></section>
-<section class="panel"><div class="panel-head"><h2>How it updates</h2></div><ol class="small"><li>Open Automation runs and start the manual job-discovery workflow.</li><li>Wait for the run and public-feed publishing step to finish.</li><li>Select Reload page to load the latest published feed.</li></ol></section></aside></div>
-<div class="foot">No automatic applications are submitted. Always verify vacancy details and application destination on the employer's site.</div></div></div>
-<script>
-let rows=[],observations=[],lastGenerated='',observationPage=0;
-const OBSERVATIONS_PER_PAGE=50;
-const $=id=>document.getElementById(id);
-const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-function https(v){try{const u=new URL(v);return u.protocol==='https:'?u.href:''}catch{return ''}}
-function options(id,values,label){const el=$(id),old=el.value;el.innerHTML='<option value="">'+label+'</option>'+values.map(v=>'<option value="'+esc(v)+'">'+esc(v)+'</option>').join('');if(values.includes(old))el.value=old}
-function sourceDate(j){const raw=j.published_utc||j.published||j.source_updated_utc||'';if(!raw)return null;const d=new Date(raw);return Number.isNaN(d.getTime())?null:d}
-function isIndiaLocation(j){const place=[j.location,j.work_location,j.work_location_country].filter(Boolean).join(' ').toLowerCase();const country=[j.country,j.employer_country].filter(Boolean).join(' ').toLowerCase();if(/(united kingdom|\\buk\\b|united states|\\busa\\b|canada|australia|singapore|uae|united arab emirates|germany|france|netherlands|ireland|switzerland|new zealand|japan|china)/.test(place+' '+country))return false;return /india|\\b(nagpur|pune|hyderabad|mumbai|bengaluru|bangalore|chennai|delhi|noida|gurugram|gurgaon|kolkata|ahmedabad|jaipur|kochi|coimbatore|indore|bhopal|lucknow|chandigarh|surat|vadodara)\\b/.test(place+' '+country)}
-function isRemote(j){return /remote|work.from.home|wfh|telecommut/i.test([j.work_mode,j.work_arrangement,j.remote_status,j.location,j.work_location].filter(Boolean).join(' '))}
-function render(){const q=$('search').value.toLowerCase();const remoteOnly=$('remoteOnly').value;const filtered=rows.filter(j=>isIndiaLocation(j)&&(remoteOnly!=='remote'||isRemote(j))&&(!q||[j.title,j.company,j.location,j.source].join(' ').toLowerCase().includes(q)));$('shown').textContent=filtered.length+' shown';$('jobs').innerHTML=filtered.length?filtered.map(j=>{const u=https(j.url||j.source_job_url);return '<article class="job"><div class="jobtop"><div><h3>'+esc(j.title)+'</h3><div class="company">'+esc(j.company)+' · '+esc(j.location)+'</div></div><div class="score">'+(j.fit_score!==''&&j.fit_score!=null?'Fit '+esc(j.fit_score):'Fit not scored')+'</div></div><div class="meta"><span class="tag">'+esc(j.fit_status||'Fit not assessed')+'</span><span class="tag">'+esc(j.date_status||'Date not verified')+'</span><span class="tag">'+esc(j.employment_type||'Employment type unverified')+'</span><span class="tag">'+esc(j.salary_evidence||'Salary not disclosed')+'</span><span class="tag">'+esc(j.work_mode||'Work mode not verified')+'</span><span class="tag">'+esc(j.source||'Source')+'</span></div><div class="jobfoot"><span class="small">'+esc(j.posting_date_evidence||'Posting date not verified')+'</span>'+(u?'<a href="'+esc(u)+'" target="_blank" rel="noopener noreferrer">Open vacancy ↗</a>':'<span class="small">No verified HTTPS source URL</span>')+'</div></article>'}).join(''):'<div class="empty">No matching India vacancies in the current feed.</div>'}
-function renderObservations(){
- const q=$('search').value.toLowerCase();
- const visible=observations.filter(j=>isIndiaLocation(j)&&(!q||[j.title,j.company,j.location,j.source,j.observation_reason].join(' ').toLowerCase().includes(q));
- const pages=Math.max(1,Math.ceil(visible.length/OBSERVATIONS_PER_PAGE));
- observationPage=Math.min(Math.max(0,observationPage),pages-1);
- const start=observationPage*OBSERVATIONS_PER_PAGE;
- const pageRows=visible.slice(start,start+OBSERVATIONS_PER_PAGE);
- $('observationShown').textContent=visible.length+' retained · page '+(observationPage+1)+' of '+pages;
- $('observationList').innerHTML=pageRows.length?pageRows.map(j=>{const u=https(j.url||j.source_job_url);return '<article class="job"><div class="jobtop"><div><h3>'+esc(j.title||'Unclassified search result')+'</h3><div class="company">'+esc(j.company||'Employer not identified')+' · '+esc(j.location||'Location unverified')+'</div></div></div><div class="meta"><span class="tag">'+esc(j.fit_status||'Vacancy status unclear')+'</span><span class="tag">'+esc(j.vacancy_classification||'Manual review')+'</span><span class="tag">'+esc(j.source||'Search source')+'</span></div><div class="jobfoot"><span class="small">'+esc(j.observation_reason||j.location_status||'Verify whether this is a vacancy.')+'</span>'+(u?'<a href="'+esc(u)+'" target="_blank" rel="noopener noreferrer">Open result ↗</a>':'')+'</div></article>'}).join(''):'<div class="empty">No additional search results to review.</div>';
- $('observationPager').innerHTML=visible.length>OBSERVATIONS_PER_PAGE?'<button class="btn" id="observationPrev" '+(observationPage===0?'disabled':'')+'>Previous</button><span class="small">Showing '+(start+1)+'–'+Math.min(start+OBSERVATIONS_PER_PAGE,visible.length)+' of '+visible.length+'</span><button class="btn" id="observationNext" '+(observationPage>=pages-1?'disabled':'')+'>Next</button>':'<span class="small">'+visible.length+' results</span>';
- const prev=$('observationPrev'),next=$('observationNext');
- if(prev)prev.addEventListener('click',()=>{observationPage--;renderObservations()});
- if(next)next.addEventListener('click',()=>{observationPage++;renderObservations()});
-}
-async function refresh(){try{const r=await fetch('data/jobs.json?ts='+Date.now(),{cache:'no-store'});if(!r.ok)throw Error('Public feed has not been published yet.');const d=await r.json();if(!Array.isArray(d.jobs))throw Error('Feed format is invalid.');rows=d.jobs.filter(j=>j&&j.title&&j.company&&https(j.url||j.source_job_url));observations=(Array.isArray(d.observations)?d.observations:[]).filter(j=>j&&j.title&&https(j.url||j.source_job_url));lastGenerated=d.generated_at||'';$('count').textContent=rows.length;$('observations').textContent=Array.isArray(d.observations)?d.observations.length:0;$('generated').textContent=lastGenerated?new Date(lastGenerated).toLocaleString():'Unknown';$('state').textContent='Live';$('summary').textContent=(d.jobs_count??rows.length)+' jobs · '+(d.observations_count??0)+' observations. '+(d.privacy||'');options('location',[...new Set(rows.map(x=>x.location).filter(Boolean))].sort(),'All locations');options('kind',[...new Set(rows.map(x=>x.employment_type).filter(Boolean))].sort(),'All employment types');render();renderObservations()}catch(e){$('state').textContent='Unavailable';$('summary').textContent=e.message;if(!rows.length)$('jobs').innerHTML='<div class="empty">'+esc(e.message)+'</div>'}}
-$('refresh').addEventListener('click',()=>window.location.reload());$('applyFilters').addEventListener('click',()=>{observationPage=0;render();renderObservations()});$('search').addEventListener('input',()=>{observationPage=0;render();renderObservations()});$('remoteOnly').addEventListener('change',()=>{observationPage=0;render()});$('dateRange').addEventListener('change',()=>{const custom=$('dateRange').value==='custom';$('dateFrom').hidden=!custom;$('dateTo').hidden=!custom;});refresh();
-</script></body></html>
+<a class="skip-link" href="#view">Skip to content</a>
+
+<div class="app">
+  <aside class="sidebar" id="sidebar" aria-label="Primary navigation">
+    <div class="brand">
+      <div class="brand-mark" aria-hidden="true">C</div>
+      <div class="brand-text">
+        <strong>Career Command</strong>
+        <span>Job search operations</span>
+      </div>
+    </div>
+    <nav class="nav" id="sidebarNav" aria-label="Sections"></nav>
+    <div class="sidebar-foot">
+      <div class="profile-mini" id="profileMini"></div>
+      <div class="feed-state" id="feedState"></div>
+    </div>
+  </aside>
+
+  <div class="main">
+    <header class="topbar">
+      <button class="icon-btn only-mobile" id="menuBtn" aria-label="Open navigation" aria-expanded="false" aria-controls="sidebar">☰</button>
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true">C</div>
+        <div class="brand-text"><strong>Career Command</strong></div>
+      </div>
+      <form class="search" id="globalSearch" role="search">
+        <span class="search-ico" aria-hidden="true">⌕</span>
+        <input type="search" id="globalQ" name="q" placeholder="Search role, employer, location…" aria-label="Search vacancies" autocomplete="off">
+      </form>
+      <div class="top-actions">
+        <span class="pill" id="feedPill" title="Feed status"><span class="dot"></span><span class="pill-text">Loading feed</span></span>
+        <button class="icon-btn" id="refreshBtn" title="Reload the published feed" aria-label="Reload the published feed">⟳</button>
+        <button class="icon-btn" id="themeBtn" title="Switch theme" aria-label="Switch light or dark theme">◐</button>
+      </div>
+    </header>
+
+    <main class="view" id="view" tabindex="-1" aria-live="polite"></main>
+
+    <footer class="appfoot">
+      Public vacancy feed only — no candidate profile, contact details, résumé, or application records are published.
+      This dashboard never submits applications. Verify every vacancy and destination on the employer's own site.
+    </footer>
+  </div>
+</div>
+
+<nav class="bottomnav" id="bottomNav" aria-label="Primary navigation"></nav>
+
+<div class="drawer-backdrop" id="drawerRoot" hidden>
+  <aside class="drawer" role="dialog" aria-modal="true" aria-labelledby="drawerTitle" id="drawerPanel"></aside>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<noscript>
+  <div style="padding:20px;font-family:system-ui">
+    <h1>JavaScript is required</h1>
+    <p>This dashboard reads the published vacancy feed in your browser. Enable JavaScript to use it.</p>
+  </div>
+</noscript>
+
+<input type="file" id="importFile" accept="application/json,.json" hidden>
+
+<script type="module" src="assets/js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,47 @@
+name: Build compact vacancy feed
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - data/jobs.json
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: compact-feed
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v5
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Run dashboard tests
+        run: npm test
+
+      - name: Build data/feed.json from the published feed
+        run: npm run build:feed
+
+      - name: Commit the compact feed when it changed
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/feed.json
+          if git diff --cached --quiet; then
+            echo "data/feed.json is unchanged."
+          else
+            git commit -m "Rebuild compact vacancy feed"
+            git push
+          fi
