@@ -2,3 +2,6 @@ node_modules/
 artifacts/
 *.log
 .DS_Store
+
+# Personal job-search data imported from Notion. Never publish this file.
+data/notion-tracker.json
